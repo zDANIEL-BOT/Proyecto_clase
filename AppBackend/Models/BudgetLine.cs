@@ -5,7 +5,7 @@ namespace AppBackend.Models;
 public class BudgetLine : BaseEntity
 {
     public int Code { get; set; }
-    public string? Name { get; set; } = string.Empty;
+    public string Name { get; set; } = string.Empty;
 
     // Relacion recursiva
     public int DependsOf { get; set; } // Id del padre
