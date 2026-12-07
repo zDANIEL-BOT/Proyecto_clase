@@ -43,6 +43,8 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<BudgetLine>(entity =>
         {
             entity.Property(p => p.DependsOf).HasColumnName("depends_of");
+            
+            // Relacion recursiva
             entity.HasOne(e => e.ParentBudgetLine)
                   .WithMany(e => e.SubBudgetLines)
                   .HasForeignKey(e => e.DependsOf)

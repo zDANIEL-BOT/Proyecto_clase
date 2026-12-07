@@ -1,5 +1,3 @@
-using AppBackend.Enums;
-
 namespace AppBackend.Models;
 
 public class Article : BaseEntity

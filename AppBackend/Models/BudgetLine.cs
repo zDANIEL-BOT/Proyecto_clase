@@ -1,3 +1,4 @@
+using System.ComponentModel.DataAnnotations;
 using AppBackend.Enums;
 
 namespace AppBackend.Models;
@@ -8,7 +9,7 @@ public class BudgetLine : BaseEntity
     public string Name { get; set; } = string.Empty;
 
     // Relacion recursiva
-    public int DependsOf { get; set; } // Id del padre
+    public int? DependsOf { get; set; } // Id del padre
     public BudgetLine? ParentBudgetLine { get; set; } // Objeto padre  
 
     // Lista de hijos o sub partidas
